@@ -1,6 +1,6 @@
 [react-dropzone라이브러리](https://react-dropzone.js.org/) 이용
 
-#HTML
+# HTML
 ```html
 <div className="plus-btn" {...getRootProps()}>
   <input {...getInputProps()} type="file" style={{ display: 'none' }} />
@@ -9,6 +9,7 @@
 ```
 html구조는 file inpt을 활성화하는 버튼 안에 file input이 들어가 있는 형태. 
 
+# React
 ```js
 import {useDropzone} from 'react-dropzone'
 
