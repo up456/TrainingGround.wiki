@@ -4,3 +4,4 @@
 
 # skill
 * [file Object url로 읽기](file_Object_url로_읽기)
+* [react-drop 기능](react_drop_기능) 
